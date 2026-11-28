@@ -98,8 +98,26 @@ def ig_sirasi():
     return True
 
 
-if os.environ.get("IG_TOKEN") and os.environ.get("IG_UPLOAD", "1") != "0" and os.environ.get("GITHUB_ACTIONS") \
-        and ig_sirasi():
+def ig_not(mesaj):
+    import datetime
+    print("Instagram:", mesaj)
+    with open(os.path.join(ROOT, "state", "ig_hata.txt"), "a", encoding="utf-8") as f:
+        f.write(f"{(datetime.datetime.utcnow() + datetime.timedelta(hours=3)):%Y-%m-%d %H:%M} {d['id']}: {mesaj}\n")
+
+
+_ig_neden = None
+if not os.environ.get("IG_TOKEN"):
+    _ig_neden = "IG_TOKEN gizli anahtarı bu adıma gelmiyor"
+elif os.environ.get("IG_UPLOAD", "1") == "0":
+    _ig_neden = "IG_UPLOAD=0 (GitHub Variables'ta kapalı)"
+elif not os.environ.get("GITHUB_ACTIONS"):
+    _ig_neden = "GitHub dışında çalışıyor"
+if _ig_neden:
+    import datetime as _dt
+    if (_dt.datetime.utcnow() + _dt.timedelta(hours=3)).hour >= int(os.environ.get("IG_SAAT") or 15):
+        ig_not("atlandı - " + _ig_neden)
+
+if not _ig_neden and ig_sirasi():
     try:
         import instagram
         ig_id = instagram.publish_reel(video, instagram.build_caption(d), d["id"])
