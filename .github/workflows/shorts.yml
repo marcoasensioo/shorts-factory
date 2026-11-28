@@ -70,7 +70,7 @@ jobs:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USERNAME: ${{ vars.IG_USERNAME }}
           # Instagram'a günde 1 video: 15:00'ten (TR) sonra biten ilk video gider (karar autopilot.py'de)
-          IG_UPLOAD: ${{ (github.event_name == 'schedule' && vars.IG_UPLOAD != '0') && '1' || '0' }}
+          IG_UPLOAD: ${{ vars.IG_UPLOAD || '1' }}   # günde 1 paylaşımı ig_son.txt sağlar
           IG_AI_LABEL: ${{ vars.IG_AI_LABEL }}
           IG_KAPAK_MS: ${{ vars.IG_KAPAK_MS }}
           IG_STORY: ${{ vars.IG_STORY }}
