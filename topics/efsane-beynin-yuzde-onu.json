@@ -1,0 +1,88 @@
+{
+ "id": "efsane-beynin-yuzde-onu",
+ "title": "Beynimizin %10'unu mu Kullanıyoruz?",
+ "template": "explainer3d",
+ "theme": "mind",
+ "tur": "efsane",
+ "voice": {
+  "engine": "edge",
+  "edge_voice": "tr-TR-AhmetNeural",
+  "edge_rate": "+8%",
+  "gap": 0.2
+ },
+ "hook": {
+  "say": "Beynimizin sadece yüzde onunu kullanırız. Efsane mi, gerçek mi?",
+  "headline": "Beynimizin sadece %10'unu kullanırız",
+  "object": "brain",
+  "extras": [
+   "lightbulb",
+   "question"
+  ]
+ },
+ "scenes": [
+  {
+   "title": "FİLMLERİN SEVDİĞİ FİKİR",
+   "object": "eye",
+   "sub": "Süper güç vaadi",
+   "say": "Bazı filmler bu fikri sever: Kalan yüzde doksanı açarsan süper güçler kazanırsın. Kulağa harika geliyor, değil mi?",
+   "extras": [
+    "brain",
+    "lightning"
+   ]
+  },
+  {
+   "title": "TARAMALAR NE DİYOR?",
+   "object": "brain",
+   "sub": "Beyin görüntüleme",
+   "say": "Beyin görüntüleme çalışmaları, sürekli boşta duran tek bir beyin bölgesi bile bulamadı. Konuşmak ya da yürümek gibi basit işlerde bile beynin neredeyse her bölgesi çalışıyor.",
+   "hukum": "EFSANE",
+   "extras": [
+    "eye",
+    "lightning"
+   ]
+  },
+  {
+   "title": "ENERJİ CANAVARI",
+   "object": "lightning",
+   "sub": "Ağırlığın %2'si, enerjinin %20'si",
+   "say": "MIT'deki bilim insanlarına göre beyin, vücut ağırlığının sadece yüzde ikisi kadar ama vücudun enerjisinin yüzde yirmisini tüketiyor. Boşta duran bir organ bu kadar enerji harcamaz.",
+   "extras": [
+    "brain",
+    "heart"
+   ]
+  },
+  {
+   "title": "PEKİ NEREDEN ÇIKTI?",
+   "object": "book",
+   "sub": "Yanlış anlaşılan bir yazı",
+   "say": "Efsanenin, psikolog William James'in insanların zihinsel kaynaklarının küçük bir kısmını kullandığı fikrinin zamanla çarpıtılmasından doğduğu düşünülüyor. Sonra kişisel gelişim kitapları bunu 'beynin yüzde onu'na çevirdi.",
+   "extras": [
+    "brain",
+    "question"
+   ]
+  }
+ ],
+ "outro": {
+  "say": "Sen bu efsaneye inanıyor muydun? Yorumlara yaz, takip etmeyi unutma!",
+  "headline": "İNANIYOR MUYDUN?",
+  "cta": "Yorumlara yaz",
+  "object": "brain",
+  "extras": [
+   "lightbulb",
+   "question"
+  ]
+ },
+ "meta": {
+  "title": "Beynimizin %10'unu mu kullanıyoruz? 🧠 #shorts",
+  "caption": "Filmlerin sevdiği %10 efsanesinin gerçeği 🧠",
+  "hashtags": [
+   "#shorts",
+   "#efsanemigerçekmi",
+   "#beyin",
+   "#psikoloji",
+   "#bilim",
+   "#keşfet",
+   "#bilgi"
+  ]
+ }
+}

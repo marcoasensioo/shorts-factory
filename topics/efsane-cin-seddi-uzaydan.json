@@ -1,0 +1,90 @@
+{
+ "id": "efsane-cin-seddi-uzaydan",
+ "title": "Çin Seddi Uzaydan Görünür mü?",
+ "template": "explainer3d",
+ "theme": "earth",
+ "tur": "efsane",
+ "voice": {
+  "engine": "edge",
+  "edge_voice": "tr-TR-AhmetNeural",
+  "edge_rate": "+8%",
+  "gap": 0.2
+ },
+ "hook": {
+  "say": "Çin Seddi, uzaydan çıplak gözle görülebilen tek insan yapısıdır. Efsane mi, gerçek mi?",
+  "headline": "Çin Seddi uzaydan çıplak gözle görünür",
+  "object": "earth",
+  "extras": [
+   "flag",
+   "eye"
+  ]
+ },
+ "scenes": [
+  {
+   "title": "ESKİ BİR İDDİA",
+   "object": "book",
+   "sub": "Uzaya çıkılmadan önce",
+   "say": "Bu iddia, insanlar uzaya çıkmadan çok önce ortaya atıldı. Kimse gidip bakamadığı için yıllarca doğru sanıldı.",
+   "extras": [
+    "earth",
+    "question"
+   ]
+  },
+  {
+   "title": "NASA NE DİYOR?",
+   "object": "eye",
+   "sub": "Çıplak gözle görünmüyor",
+   "say": "NASA'ya göre Çin Seddi, alçak Dünya yörüngesinden genellikle çıplak gözle görünmüyor. Ay'dan ise kesinlikle görünmüyor.",
+   "hukum": "EFSANE",
+   "extras": [
+    "satellite",
+    "earth"
+   ]
+  },
+  {
+   "title": "ÇOK İNCE, RENGİ AYNI",
+   "object": "mountain",
+   "sub": "Astronotların açıklaması",
+   "say": "Astronot Chris Hadfield'a göre sur, çok dar ve arazinin kıvrımlarını ve renklerini takip ettiği için uzaydan seçilmiyor. Çin'in ilk astronotu Yang Liwei de onu göremediğini söyledi.",
+   "extras": [
+    "astronaut",
+    "eye"
+   ]
+  },
+  {
+   "title": "ZOOM İLE MÜMKÜN",
+   "object": "telescope",
+   "sub": "2004'teki fotoğraf",
+   "say": "Ama yakınlaştırmalı bir objektifle mümkün. 2004'te astronot Leroy Chiao, Uluslararası Uzay İstasyonu'ndan Çin Seddi'nin doğrulanabilen ilk fotoğrafı olduğu düşünülen kareyi çekti.",
+   "hukum": "KISMEN",
+   "hukum_t": 1.6,
+   "extras": [
+    "satellite",
+    "astronaut"
+   ]
+  }
+ ],
+ "outro": {
+  "say": "Uzaydan bakabilsen ilk neyi görmek isterdin? Yorumlara yaz, takip etmeyi unutma!",
+  "headline": "İLK NEYİ GÖRÜRDÜN?",
+  "cta": "Yorumlara yaz",
+  "object": "earth",
+  "extras": [
+   "astronaut",
+   "question"
+  ]
+ },
+ "meta": {
+  "title": "Çin Seddi uzaydan görünür mü? 🌏 #shorts",
+  "caption": "Yıllardır anlatılan efsane ve astronotların cevabı 🌏",
+  "hashtags": [
+   "#shorts",
+   "#efsanemigerçekmi",
+   "#uzay",
+   "#tarih",
+   "#bilim",
+   "#keşfet",
+   "#bilgi"
+  ]
+ }
+}

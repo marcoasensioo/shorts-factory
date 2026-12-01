@@ -1,0 +1,87 @@
+{
+ "id": "efsane-balik-hafizasi",
+ "title": "Japon Balığının Hafızası 3 Saniye mi?",
+ "template": "explainer3d",
+ "theme": "ocean",
+ "tur": "efsane",
+ "voice": {
+  "engine": "edge",
+  "edge_voice": "tr-TR-AhmetNeural",
+  "edge_rate": "+8%",
+  "gap": 0.2
+ },
+ "hook": {
+  "say": "Japon balıklarının hafızası sadece 3 saniyedir. Efsane mi, gerçek mi?",
+  "headline": "Japon balıklarının hafızası 3 saniyedir",
+  "object": "fish",
+  "extras": [
+   "brain",
+   "clock"
+  ]
+ },
+ "scenes": [
+  {
+   "title": "HEP KISA AMA…",
+   "object": "clock",
+   "sub": "2, 3 ya da 10 saniye",
+   "say": "Bu iddianın süresi yere göre değişiyor. Bazıları 2 saniye diyor, bazıları 10. Ama hep çok kısa.",
+   "extras": [
+    "fish",
+    "question"
+   ]
+  },
+  {
+   "title": "YEM SAATİ",
+   "object": "fish",
+   "sub": "Akvaryum deneyi",
+   "say": "Japon balıkları hep akvaryumun aynı köşesinde beslenirse, beslenme saatinde o köşeye gitmeyi çabucak öğreniyor ve hatırlıyor.",
+   "extras": [
+    "clock",
+    "brain"
+   ]
+  },
+  {
+   "title": "AYLARCA HATIRLAR",
+   "object": "brain",
+   "sub": "Bilimsel cevap",
+   "say": "Bilim insanlarına göre japon balıklarının hafızası haftalar, aylar, hatta yıllar sürebiliyor. Bunu gösteren araştırmalar 60 yılı aşkın süredir yapılıyor.",
+   "hukum": "EFSANE",
+   "extras": [
+    "fish",
+    "hourglass"
+   ]
+  },
+  {
+   "title": "LABİRENT USTASI",
+   "object": "fish",
+   "sub": "Hem zeki hem hafızası güçlü",
+   "say": "Üstelik ağlardan kaçmayı ve labirentte yol bulmayı öğrenebiliyorlar. Bunu haftalar, hatta aylar sonra bile tekrar yapabiliyorlar.",
+   "extras": [
+    "compass",
+    "brain"
+   ]
+  }
+ ],
+ "outro": {
+  "say": "Sence en çok haksızlığa uğrayan hayvan hangisi? Yorumlara yaz, takip etmeyi unutma!",
+  "headline": "SENCE HANGİSİ?",
+  "cta": "Yorumlara yaz",
+  "object": "fish",
+  "extras": [
+   "question",
+   "brain"
+  ]
+ },
+ "meta": {
+  "title": "Japon balığının hafızası 3 saniye mi? 🐟 #shorts",
+  "caption": "3 saniyelik hafıza efsanesi ve bilimin cevabı 🐟",
+  "hashtags": [
+   "#shorts",
+   "#efsanemigerçekmi",
+   "#hayvanlar",
+   "#bilim",
+   "#keşfet",
+   "#bilgi"
+  ]
+ }
+}

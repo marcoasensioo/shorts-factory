@@ -1,0 +1,95 @@
+{
+ "id": "sayilarla-buyuk-piramit",
+ "title": "Sayılarla Büyük Piramit",
+ "template": "explainer3d",
+ "theme": "warm",
+ "tur": "sayilar",
+ "voice": {
+  "engine": "edge",
+  "edge_voice": "tr-TR-AhmetNeural",
+  "edge_rate": "+8%",
+  "gap": 0.2
+ },
+ "hook": {
+  "say": "Büyük Piramit'i sayılarla tanıyalım. Son sayı seni çok şaşırtacak!",
+  "headline": "Büyük Piramit",
+  "object": "pyramid",
+  "extras": [
+   "sun",
+   "crown"
+  ]
+ },
+ "scenes": [
+  {
+   "title": "YAPILDIĞINDA BOYU",
+   "object": "pyramid",
+   "sub": "Bugün yaklaşık 138,5 metre",
+   "say": "Büyük Piramit yapıldığında yaklaşık 147 metre yüksekliğindeydi. Binlerce yıl boyunca insan yapımı en yüksek yapı olarak kaldı.",
+   "count": 147,
+   "unit": "metre",
+   "extras": [
+    "sun",
+    "flag"
+   ]
+  },
+  {
+   "title": "TAŞ BLOK",
+   "object": "mountain",
+   "sub": "Ortalama 2,5 ton",
+   "say": "Yaklaşık 2 milyon 300 bin taş bloktan oluşuyor. Blokların ortalama ağırlığı yaklaşık 2,5 ton.",
+   "count": 2300000,
+   "unit": "blok",
+   "extras": [
+    "pyramid",
+    "hand"
+   ]
+  },
+  {
+   "title": "YAPIM SÜRESİ",
+   "object": "hourglass",
+   "sub": "Herodot'a göre",
+   "say": "Antik tarihçi Herodot'a göre piramidin yapımı yaklaşık 20 yıl sürdü.",
+   "count": 20,
+   "unit": "yıl",
+   "extras": [
+    "pyramid",
+    "clock"
+   ]
+  },
+  {
+   "title": "YAŞI",
+   "object": "crown",
+   "sub": "Hâlâ ayakta",
+   "say": "Ve piramit yaklaşık 4 bin 500 yıldır ayakta. Antik Dünyanın Yedi Harikası'ndan bugüne kalan tek yapı.",
+   "count": 4500,
+   "unit": "yıl",
+   "extras": [
+    "pyramid",
+    "star"
+   ]
+  }
+ ],
+ "outro": {
+  "say": "Sence piramitlerle ilgili en şaşırtıcı sayı hangisi? Yorumlara yaz, takip etmeyi unutma!",
+  "headline": "SENCE HANGİSİ?",
+  "cta": "Yorumlara yaz",
+  "object": "pyramid",
+  "extras": [
+   "question",
+   "crown"
+  ]
+ },
+ "meta": {
+  "title": "Sayılarla Büyük Piramit 🏜️ #shorts",
+  "caption": "2,3 milyon blok, 20 yıl, 4.500 yaş: Büyük Piramit sayılarla 🏜️",
+  "hashtags": [
+   "#shorts",
+   "#sayılarla",
+   "#tarih",
+   "#mısır",
+   "#piramit",
+   "#keşfet",
+   "#bilgi"
+  ]
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "id": "efsane-yildirim-iki-kez",
+ "title": "Yıldırım Aynı Yere İki Kez Düşmez mi?",
+ "template": "explainer3d",
+ "theme": "storm",
+ "tur": "efsane",
+ "voice": {
+  "engine": "edge",
+  "edge_voice": "tr-TR-AhmetNeural",
+  "edge_rate": "+8%",
+  "gap": 0.2
+ },
+ "hook": {
+  "say": "Yıldırım aynı yere asla iki kez düşmez. Efsane mi, gerçek mi?",
+  "headline": "Yıldırım aynı yere iki kez düşmez",
+  "object": "lightning",
+  "extras": [
+   "cloud",
+   "question"
+  ]
+ },
+ "scenes": [
+  {
+   "title": "ÜNLÜ BİR SÖZ",
+   "object": "book",
+   "sub": "Atasözü gibi",
+   "say": "Bu söz, kötü bir şeyin aynı kişinin başına ikinci kez gelmeyeceğini anlatmak için kullanılır. Ama gerçek yıldırımlar için durum çok farklı.",
+   "extras": [
+    "lightning",
+    "cloud"
+   ]
+  },
+  {
+   "title": "TEKRAR TEKRAR",
+   "object": "lightning",
+   "sub": "Yüksek ve yalnız yerler",
+   "say": "ABD Ulusal Okyanus ve Atmosfer İdaresi'ne göre yıldırım aynı yere tekrar tekrar düşebilir, hatta sık sık düşer. Özellikle yüksek ve yalnız duran yerlere.",
+   "hukum": "EFSANE",
+   "extras": [
+    "cloud",
+    "mountain"
+   ]
+  },
+  {
+   "title": "YILDA 25 KEZ",
+   "object": "lightning",
+   "sub": "Empire State Binası",
+   "say": "Mesela New York'taki Empire State Binası'na yılda ortalama 20 ila 25 kez yıldırım düşüyor. Bina, yıldırımı güvenle toprağa ileten bir paratonerle korunuyor.",
+   "extras": [
+    "flag",
+    "cloud"
+   ]
+  },
+  {
+   "title": "KORUNMAK İÇİN",
+   "object": "cloud",
+   "sub": "Gök gürlüyorsa içeri gir",
+   "say": "O yüzden fırtınada açık alanda kalma. Gök gürültüsü duyuyorsan en güvenli yer kapalı bir bina.",
+   "extras": [
+    "lightning",
+    "heart"
+   ]
+  }
+ ],
+ "outro": {
+  "say": "Sen hiç çok yakına düşen bir yıldırım gördün mü? Yorumlara yaz, takip etmeyi unutma!",
+  "headline": "GÖRDÜN MÜ?",
+  "cta": "Yorumlara yaz",
+  "object": "lightning",
+  "extras": [
+   "cloud",
+   "question"
+  ]
+ },
+ "meta": {
+  "title": "Yıldırım aynı yere iki kez düşmez mi? ⚡ #shorts",
+  "caption": "Ünlü sözün bilimsel gerçeği ⚡",
+  "hashtags": [
+   "#shorts",
+   "#efsanemigerçekmi",
+   "#doğa",
+   "#hava",
+   "#bilim",
+   "#keşfet",
+   "#bilgi"
+  ]
+ }
+}
