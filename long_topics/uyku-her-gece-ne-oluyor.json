@@ -1,0 +1,204 @@
+{
+ "id": "uyku-her-gece-ne-oluyor",
+ "title": "Uyku: Her Gece Beyninde Neler Oluyor?",
+ "template": "explainer3d",
+ "format": "long",
+ "theme": "mind",
+ "voice": {
+  "engine": "edge",
+  "edge_voice": "tr-TR-AhmetNeural",
+  "edge_rate": "+4%",
+  "gap": 0.35
+ },
+ "hook": {
+  "say": "Hayatının yaklaşık üçte birini uyuyarak geçiriyorsun. 90 yaşına kadar yaşarsan, bu neredeyse 30 yıl demek. Peki gözlerini kapattığında gerçekten ne oluyor? Beynin kapanıyor mu, yoksa tam tersine gece boyunca gizli bir mesai mi yapıyor? Cevap düşündüğünden çok daha şaşırtıcı.",
+  "kicker": "BELGESEL",
+  "headline": "UYKU",
+  "object": "bed",
+  "extras": [
+   "moon",
+   "brain"
+  ]
+ },
+ "scenes": [
+  {
+   "title": "HAYATIN ÜÇTE BİRİ",
+   "object": "bed",
+   "sub": "Yemek ve su kadar önemli",
+   "say": "ABD Ulusal Sağlık Enstitüleri'ne göre zamanımızın yaklaşık üçte birini uyuyarak geçiriyoruz. Ve kaliteli uyku, hayatta kalmak için yemek ve su kadar önemli. Ama uykunun asıl amacı, bilim için hâlâ tam çözülmüş değil.",
+   "kicker": "1. BÖLÜM",
+   "extras": [
+    "clock",
+    "heart"
+   ]
+  },
+  {
+   "title": "1924: BEYİN DALGALARI",
+   "object": "lightning",
+   "sub": "Hans Berger'in buluşu",
+   "say": "Uzun süre uyku, filozofların konusuydu. Her şey 1924'te değişti. Alman psikiyatrist Hans Berger, beyindeki elektriksel etkinliği kaydeden cihazı, yani EEG'yi icat etti. Artık uyuyan bir beynin ne yaptığını görebiliyorduk.",
+   "extras": [
+    "brain",
+    "book"
+   ]
+  },
+  {
+   "title": "UYKUYA DALIŞ",
+   "object": "moon",
+   "sub": "1. evre: birkaç dakika",
+   "say": "Uykuya dalarken ilk evre çok hızlı gelir. Kalp atışın ve nefesin yavaşlar, kasların gevşer. Bu hafif uyku genellikle sadece birkaç dakika sürer. Bu yüzden bu evrede seni uyandırmak çok kolaydır.",
+   "kicker": "2. BÖLÜM",
+   "extras": [
+    "bed",
+    "heart"
+   ]
+  },
+  {
+   "title": "2. EVRE",
+   "object": "bed",
+   "sub": "Vücut ısısı düşer",
+   "say": "İkinci evrede uyku derinleşir. Vücut ısın düşer, göz hareketlerin durur. Beyin dalgaların yavaşlar ama arada kısa elektrik patlamaları görülür. Bilim insanları bu patlamaların hafızayla ilişkili olduğunu düşünüyor.",
+   "extras": [
+    "thermometer",
+    "lightning"
+   ]
+  },
+  {
+   "title": "DERİN UYKU",
+   "object": "moon",
+   "sub": "Uyandırmak çok zor",
+   "say": "Sonra en derin evre gelir. Kalp atışın ve nefesin en düşük seviyeye iner, beyin dalgaların iyice yavaşlar. Bu evrede seni uyandırmak gerçekten zordur. Derin uyku, gecenin ilk yarısında daha uzun sürer.",
+   "extras": [
+    "heart",
+    "lungs"
+   ]
+  },
+  {
+   "title": "REM UYKUSU",
+   "object": "eye",
+   "sub": "Gözler hızla hareket eder",
+   "say": "Ve sonra en tuhaf evre: REM. Adı, İngilizce 'hızlı göz hareketi' anlamına geliyor. Göz kapaklarının altında gözlerin hızla oynar. Nefesin hızlanır. Ve en canlı rüyalarını bu evrede görürsün.",
+   "kicker": "3. BÖLÜM",
+   "extras": [
+    "brain",
+    "star"
+   ]
+  },
+  {
+   "title": "RÜYALARIN KAYNAĞI",
+   "object": "brain",
+   "sub": "Talamus görüntü gönderir",
+   "say": "REM uykusunda beynin derinlerindeki talamus adlı bölge, beynin dış katmanına görüntüler, sesler ve hisler gönderir. Rüyalarımızı dolduran şey, bu sinyaller. Ama vücut bu sırada büyük ölçüde hareketsiz kalır.",
+   "extras": [
+    "eye",
+    "lightning"
+   ]
+  },
+  {
+   "title": "90 DAKİKALIK DÖNGÜ",
+   "object": "clock",
+   "sub": "Her gece 4-5 kez",
+   "say": "Bu evrelerin hepsi bir döngü oluşturur ve bir döngü yaklaşık 90 dakika sürer. İyi bir gecede bu döngüden dört ya da beş kez geçeriz. Sabaha doğru REM evreleri uzar. Bu yüzden en canlı rüyaları genellikle sabaha karşı görürüz.",
+   "extras": [
+    "moon",
+    "sun"
+   ]
+  },
+  {
+   "title": "GECE MESAİSİ",
+   "object": "brain",
+   "sub": "Hangi anılar kalacak?",
+   "say": "Uykunun en önemli görevlerinden biri hafıza. Uyurken beyin, gün içinde yaşadıklarını adeta düzenler: Hangi anıları saklayacağına, hangilerini atacağına karar verir. Uykusuz kaldığında öğrenmenin zorlaşmasının bir sebebi bu.",
+   "kicker": "4. BÖLÜM",
+   "extras": [
+    "book",
+    "lightbulb"
+   ]
+  },
+  {
+   "title": "BEYİN TEMİZLİĞİ",
+   "object": "drop",
+   "sub": "Glimfatik sistem",
+   "say": "Bilim insanı Maiken Nedergaard ve ekibi, beynin kendine has bir atık temizleme sistemi keşfetti ve buna glimfatik sistem adını verdi. Bu sistem, beyin hücrelerinin arasında biriken atıkları sıvıyla yıkayarak uzaklaştırıyor.",
+   "extras": [
+    "brain",
+    "bacteria"
+   ]
+  },
+  {
+   "title": "2013: UYKU TEMİZLER",
+   "object": "moon",
+   "sub": "En çok uykuda çalışıyor",
+   "say": "2013'te aynı ekip çok önemli bir şey daha buldu: Bu temizlik sistemi en çok uyku sırasında çalışıyor. Nedergaard'ın sözleriyle, uyanıklık bu sistemi adeta kapatıyor. Yani her gece beynin bir temizlik mesaisine giriyor.",
+   "extras": [
+    "drop",
+    "brain"
+   ]
+  },
+  {
+   "title": "HÂLÂ TARTIŞILIYOR",
+   "object": "question",
+   "sub": "Bilim böyle ilerler",
+   "say": "Dürüst olmak gerekirse, glimfatik sistem fikri hâlâ tartışılıyor ve bazı bilim insanları bu bulgulara şüpheyle yaklaşıyor. Ama uykunun beyin sağlığı için ne kadar önemli olduğu konusunda bilim insanları büyük ölçüde hemfikir.",
+   "extras": [
+    "book",
+    "brain"
+   ]
+  },
+  {
+   "title": "EKRAN IŞIĞI",
+   "object": "phone",
+   "sub": "Melatonin baskılanır",
+   "say": "Peki modern hayat uykumuzu nasıl etkiliyor? Geceleri gelen ışık, uyku düzenimizi ayarlamaya yardım eden melatonin hormonunun üretimini baskılıyor. Yani yatmadan önce baktığın ekran, uykunu sandığından daha fazla etkileyebilir.",
+   "kicker": "5. BÖLÜM",
+   "extras": [
+    "moon",
+    "eye"
+   ]
+  },
+  {
+   "title": "UYKUSUZLUĞUN BEDELİ",
+   "object": "brain",
+   "sub": "Dikkat ve tepki",
+   "say": "Uykusuz kaldığında beynin yeni bağlantılar kurmakta zorlanıyor. Odaklanmak zorlaşıyor, tepki süren uzuyor. Uyku; kalp, akciğerler, bağışıklık ve ruh hali dahil vücudun neredeyse her sistemini etkiliyor.",
+   "extras": [
+    "heart",
+    "lightning"
+   ]
+  },
+  {
+   "title": "İYİ BİR GECE İÇİN",
+   "object": "bed",
+   "sub": "Düzen ve karanlık",
+   "say": "Bilim insanlarının en sık verdiği öneriler basit: Her gün aynı saatte yatıp kalkmak, yatak odasını karanlık ve serin tutmak, yatmadan önce parlak ekranlardan uzak durmak. Belki de en ucuz sağlık yatırımı, iyi bir gece uykusu.",
+   "kicker": "FİNAL",
+   "extras": [
+    "moon",
+    "clock"
+   ]
+  }
+ ],
+ "outro": {
+  "say": "Her gece beyninde olanları anlattık: evreler, rüyalar, hafıza ve gece temizliği. Sen gecede kaç saat uyuyorsun ve en son ne zaman bir rüyanı hatırladın? Yorumlara yaz, abone olmayı da unutma!",
+  "headline": "SEN KAÇ SAAT?",
+  "cta": "Yorumlara yaz",
+  "object": "bed",
+  "extras": [
+   "moon",
+   "brain"
+  ]
+ },
+ "meta": {
+  "title": "Uyku: Her Gece Beyninde Neler Oluyor? 🌙 | Rüyalar, Hafıza ve Beynin Temizliği",
+  "caption": "Uykunun evreleri, rüyaların kaynağı ve beynin gece temizlik sistemi: her gece kafanın içinde olan şaşırtıcı şeyler.",
+  "hashtags": [
+   "#uyku",
+   "#beyin",
+   "#bilim",
+   "#sağlık",
+   "#psikoloji",
+   "#belgesel",
+   "#keşifkutusu"
+  ]
+ }
+}

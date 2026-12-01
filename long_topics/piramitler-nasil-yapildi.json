@@ -1,0 +1,222 @@
+{
+ "id": "piramitler-nasil-yapildi",
+ "title": "Piramitler Nasıl Yapıldı?",
+ "template": "explainer3d",
+ "format": "long",
+ "theme": "warm",
+ "voice": {
+  "engine": "edge",
+  "edge_voice": "tr-TR-AhmetNeural",
+  "edge_rate": "+4%",
+  "gap": 0.35
+ },
+ "hook": {
+  "say": "Yaklaşık 4.500 yıl önce, elektrik yokken, vinç yokken, demir aletler bile yokken, insanlar milyonlarca taş bloğu üst üste koyup yaklaşık 147 metrelik bir dağ inşa etti. Peki bunu nasıl başardılar? Ve kim yaptı? Cevabın bir kısmı, 2013'te bir mağarada bulunan, dünyanın en eski yazılı belgesinde saklı.",
+  "kicker": "BELGESEL",
+  "headline": "PİRAMİTLER NASIL YAPILDI?",
+  "object": "pyramid",
+  "extras": [
+   "sun",
+   "crown"
+  ]
+ },
+ "scenes": [
+  {
+   "title": "BİR FİRAVUNUN MEZARI",
+   "object": "crown",
+   "sub": "Firavun Keops (Khufu)",
+   "say": "Hikâyemiz Mısır'da, Giza platosunda başlıyor. Büyük Piramit, Firavun Keops, diğer adıyla Khufu için yapıldı. Amacı bir anıt değil, bir mezardı: Firavunun öbür dünyaya yolculuğunu güvenceye alacak sonsuz bir ev.",
+   "kicker": "1. BÖLÜM",
+   "extras": [
+    "pyramid",
+    "hourglass"
+   ]
+  },
+  {
+   "title": "147 METRE",
+   "object": "pyramid",
+   "sub": "Bugün yaklaşık 138,5 metre",
+   "say": "Büyük Piramit yapıldığında yaklaşık 146,6 metre yüksekliğindeydi. Bugün tepesindeki taşı ve dış kaplaması kaybolduğu için yaklaşık 138,5 metre. Binlerce yıl boyunca, insan eliyle yapılmış en yüksek yapı olarak kaldı.",
+   "extras": [
+    "sun",
+    "flag"
+   ]
+  },
+  {
+   "title": "2,3 MİLYON BLOK",
+   "object": "mountain",
+   "sub": "Ortalama 2,5 ton",
+   "say": "Piramit yaklaşık 2,3 milyon taş bloktan oluşuyor. Blokların ortalama ağırlığı yaklaşık 2,5 ton, en ağırları ise 15 tona kadar çıkıyor. Bütün yapının ağırlığı yaklaşık 6 milyon ton.",
+   "extras": [
+    "pyramid",
+    "dumbbell"
+   ]
+  },
+  {
+   "title": "YAKLAŞIK 20 YIL",
+   "object": "hourglass",
+   "sub": "Keops'un saltanatı boyunca",
+   "say": "Antik Yunan tarihçisi Herodot'a göre piramidin yapımı yaklaşık 20 yıl sürdü. Bu da kabaca Keops'un saltanat süresine denk geliyor. Yani bütün bir ülke, yirmi yıl boyunca tek bir projeye odaklandı.",
+   "extras": [
+    "crown",
+    "clock"
+   ]
+  },
+  {
+   "title": "KÖLELER Mİ YAPTI?",
+   "object": "question",
+   "sub": "Yaygın bir inanış",
+   "say": "Uzun süre piramitleri kölelerin yaptığına inanıldı. Filmler ve hikâyeler de bu fikri yaydı. Ama arkeolojik bulgular bambaşka bir tablo çiziyor.",
+   "kicker": "2. BÖLÜM",
+   "extras": [
+    "pyramid",
+    "hand"
+   ]
+  },
+  {
+   "title": "İŞÇİ KÖYÜ",
+   "object": "hand",
+   "sub": "1999'daki kazılar",
+   "say": "1999'da arkeologlar, Giza'daki piramitlerin yakınında işçilerin yaşadığı yerleşimi ortaya çıkarmaya başladı. Uzun barakalar, geniş sokaklar, fırınlar ve işçilerin mezarları bulundu. Mezarlar, piramidin gölgesinde, saygıyla yapılmıştı.",
+   "extras": [
+    "bone",
+    "pyramid"
+   ]
+  },
+  {
+   "title": "20-30 BİN İŞÇİ",
+   "object": "hand",
+   "sub": "Herodot 100 bin demişti",
+   "say": "Herodot, piramidi 100 bin kişinin yaptığını yazmıştı. Günümüz bilim insanları ise sayının çok daha az, yaklaşık 20 ila 30 bin kişi olduğunu düşünüyor. Taş ustaları, mühendisler, mimarlar ve dönemsel çalışan işçiler.",
+   "extras": [
+    "book",
+    "question"
+   ]
+  },
+  {
+   "title": "AĞIR BİR İŞ",
+   "object": "bone",
+   "sub": "İskeletler ne anlatıyor?",
+   "say": "İşçilerin kemikleri üzerinde yapılan incelemeler, işin gerçekten çok ağır olduğunu gösteriyor. Ama aynı zamanda bu insanların tedavi gördüğünü de anlatıyor. Kırılan kemiklerin iyileştirildiği izler var. Yani kölelerden çok, bakılan ve değer verilen işçilerdi.",
+   "extras": [
+    "heart",
+    "hand"
+   ]
+  },
+  {
+   "title": "2013: BİR MAĞARA",
+   "object": "book",
+   "sub": "Kızıldeniz kıyısı, Wadi al-Jarf",
+   "say": "Şimdi hikâyenin en heyecanlı kısmına geliyoruz. 2013'te Fransız arkeolog Pierre Tallet ve ekibi, Kızıldeniz kıyısındaki Wadi al-Jarf'ta, kayalara oyulmuş mağaralarda papirüsler buldu. Bunlar, bilinen en eski papirüslerdi.",
+   "kicker": "3. BÖLÜM",
+   "extras": [
+    "eye",
+    "compass"
+   ]
+  },
+  {
+   "title": "MERER'İN GÜNLÜĞÜ",
+   "object": "book",
+   "sub": "4.500 yıllık bir iş defteri",
+   "say": "Papirüslerin en iyi korunmuş olanları, Merer adlı orta rütbeli bir müfettişin tuttuğu günlüktü. Merer, ekibiyle yaptığı işleri gün gün, hatta yarım gün yarım gün kaydetmişti. Ve bu ekip, Büyük Piramit için çalışıyordu.",
+   "extras": [
+    "hourglass",
+    "hand"
+   ]
+  },
+  {
+   "title": "TURA'DAN GİZA'YA",
+   "object": "drop",
+   "sub": "Taşlar tekneyle taşındı",
+   "say": "Merer'in günlüğü, beyaz kireçtaşı blokların Nil'in karşı kıyısındaki Tura taş ocaklarından kesilip teknelerle Giza'ya taşındığını anlatıyor. Bu parlak beyaz taşların, piramidin dış kaplaması için kullanıldığı düşünülüyor.",
+   "extras": [
+    "mountain",
+    "pyramid"
+   ]
+  },
+  {
+   "title": "NİL BİR OTOYOLDU",
+   "object": "drop",
+   "sub": "Kanallar ve limanlar",
+   "say": "Yani Mısırlılar, en ağır işi suya yaptırıyordu. Nil Nehri ve kazılan kanallar sayesinde tonlarca taş, teknelerle şantiyenin yakınına kadar getirilebiliyordu. Günlükte, işi yöneten kişinin adı bile geçiyor: Keops'un üvey kardeşi Ankhhaf.",
+   "extras": [
+    "compass",
+    "sun"
+   ]
+  },
+  {
+   "title": "PEKİ NASIL YÜKSELTİLDİ?",
+   "object": "question",
+   "sub": "En çok tartışılan soru",
+   "say": "Bloklar şantiyeye geldi, peki 140 metreden yükseğe nasıl çıkarıldı? Burada dürüst olmak gerekiyor: Bilim insanları bunun tam olarak nasıl yapıldığı konusunda hâlâ tartışıyor.",
+   "kicker": "4. BÖLÜM",
+   "extras": [
+    "pyramid",
+    "mountain"
+   ]
+  },
+  {
+   "title": "RAMPA TEORİSİ",
+   "object": "mountain",
+   "sub": "En güçlü açıklama",
+   "say": "Britannica'ya göre en makul teori şu: Mısırlılar tuğla, toprak ve kumdan bir rampa yaptı. Piramit yükseldikçe rampa da yükseltildi ve uzatıldı. Bloklar bu rampadan kızaklar, merdaneler ve kaldıraçlarla yukarı çekildi.",
+   "extras": [
+    "hand",
+    "pyramid"
+   ]
+  },
+  {
+   "title": "KUSURSUZ HESAP",
+   "object": "compass",
+   "sub": "Yönler ve açılar",
+   "say": "Üstelik piramit inanılmaz bir hassasiyetle yapıldı. Tabanının her bir kenarı yaklaşık 230 metre ve yüzeyleri yaklaşık 52 derecelik bir eğimle yükseliyor. Bütün bunlar, modern aletler olmadan hesaplandı.",
+   "extras": [
+    "pyramid",
+    "sun"
+   ]
+  },
+  {
+   "title": "PARLAYAN BİR DAĞ",
+   "object": "sun",
+   "sub": "Kayıp beyaz kaplama",
+   "say": "Piramit yapıldığında bugünkü gibi basamaklı ve sarımsı değildi. Dışı, cilalı beyaz kireçtaşıyla kaplıydı ve güneşte parlıyordu. Bu kaplama taşlarının çoğu, sonraki yüzyıllarda sökülüp başka yapılarda kullanıldı.",
+   "extras": [
+    "pyramid",
+    "star"
+   ]
+  },
+  {
+   "title": "AYAKTA KALAN TEK HARİKA",
+   "object": "crown",
+   "sub": "Antik Dünyanın Yedi Harikası",
+   "say": "Antik Dünyanın Yedi Harikası'ndan bugüne ayakta kalan tek yapı, Büyük Piramit. Diğer altısı ya yıkıldı ya da tamamen kayboldu. Ama bu piramit, 4.500 yıldır yerinde duruyor.",
+   "kicker": "FİNAL",
+   "extras": [
+    "pyramid",
+    "hourglass"
+   ]
+  }
+ ],
+ "outro": {
+  "say": "Piramitlerin gerçek hikâyesini anlattık: köleler değil, binlerce usta işçi, akıllıca bir lojistik ve 4.500 yıllık bir günlük. Sence piramitlerle ilgili hâlâ çözülemeyen en büyük gizem ne? Yorumlara yaz, abone olmayı da unutma!",
+  "headline": "EN BÜYÜK GİZEM?",
+  "cta": "Yorumlara yaz",
+  "object": "pyramid",
+  "extras": [
+   "question",
+   "crown"
+  ]
+ },
+ "meta": {
+  "title": "Piramitler Nasıl Yapıldı? 🏜️ | 4.500 Yıllık Günlük ve Gerçek Hikâye",
+  "caption": "Kölelerin yaptığı efsanesi, 2013'te bulunan dünyanın en eski papirüsü ve 2,3 milyon taş blok: Büyük Piramit'in gerçek hikâyesi.",
+  "hashtags": [
+   "#tarih",
+   "#mısır",
+   "#piramit",
+   "#arkeoloji",
+   "#belgesel",
+   "#keşifkutusu"
+  ]
+ }
+}

@@ -1,0 +1,214 @@
+{
+ "id": "penisilin-dunyayi-degistiren-kaza",
+ "title": "Penisilin: Dünyayı Değiştiren Kaza",
+ "template": "explainer3d",
+ "format": "long",
+ "theme": "lab",
+ "voice": {
+  "engine": "edge",
+  "edge_voice": "tr-TR-AhmetNeural",
+  "edge_rate": "+4%",
+  "gap": 0.35
+ },
+ "hook": {
+  "say": "1928'den önce, bahçede gül budarken eline batan küçük bir diken seni öldürebilirdi. Basit bir sıyrık, tedavisi olmayan bir enfeksiyona dönüşebiliyordu. Sonra bir bilim insanı tatile çıktı, laboratuvarını dağınık bıraktı ve dönüşünde tıp tarihinin en önemli keşiflerinden birini yaptı. Bu, penisilinin hikâyesi.",
+  "kicker": "BELGESEL",
+  "headline": "DÜNYAYI DEĞİŞTİREN KAZA",
+  "object": "bacteria",
+  "extras": [
+   "pill",
+   "clock"
+  ]
+ },
+ "scenes": [
+  {
+   "title": "ANTİBİYOTİKSİZ DÜNYA",
+   "object": "bacteria",
+   "sub": "Bir sıyrık bile ölümcüldü",
+   "say": "Penisilinden önce, zatürreden kan zehirlenmesine kadar pek çok bakteriyel enfeksiyonun etkili bir tedavisi yoktu. Avustralya Ulusal Müzesi'nin anlattığına göre, kesik, sıyrık ya da su toplaması gibi küçük yaralar bile ölümcül enfeksiyonlara yol açabiliyordu.",
+   "kicker": "1. BÖLÜM",
+   "extras": [
+    "hand",
+    "thermometer"
+   ]
+  },
+  {
+   "title": "ALEXANDER FLEMING",
+   "object": "book",
+   "sub": "Londra, St Mary's Hastanesi",
+   "say": "Hikâyenin kahramanı İskoç hekim ve bakteriyolog Alexander Fleming. Londra'daki St Mary's Hastanesi'nde çalışıyor ve stafilokok adlı bakterileri inceliyordu. Bu bakteriler boğaz ağrısından apselere kadar pek çok enfeksiyona yol açıyordu.",
+   "extras": [
+    "bacteria",
+    "eye"
+   ]
+  },
+  {
+   "title": "DAĞINIK BİR MASA",
+   "object": "jar",
+   "sub": "Tatile çıkmadan önce",
+   "say": "1928 yazında Fleming tatile çıktı. Giderken laboratuvar masasında, içinde stafilokok bakterisi üretilen petri kaplarını bırakmıştı. Bu küçük dağınıklık, tarihin akışını değiştirecekti.",
+   "extras": [
+    "bacteria",
+    "clock"
+   ]
+  },
+  {
+   "title": "EYLÜL 1928",
+   "object": "eye",
+   "sub": "Bir kapta tuhaf bir şey",
+   "say": "Eylül 1928'de Fleming tatilden döndü ve kapları incelemeye başladı. Kaplardan birinde bir şey dikkatini çekti: Kaba bir küf bulaşmıştı. Ve küfün etrafındaki bakteriler ölmüştü.",
+   "kicker": "2. BÖLÜM",
+   "extras": [
+    "jar",
+    "bacteria"
+   ]
+  },
+  {
+   "title": "KÜF BAKTERİYİ ÖLDÜRÜYOR",
+   "object": "bacteria",
+   "sub": "Penicillium küfü",
+   "say": "Fleming, Penicillium adlı bir küfün bakterileri öldüren bir madde salgıladığını deneylerle gösteren ilk kişi oldu. Bu maddeye, küfün adından esinlenerek penisilin adını verdi.",
+   "extras": [
+    "jar",
+    "lightbulb"
+   ]
+  },
+  {
+   "title": "UNUTULAN KEŞİF",
+   "object": "hourglass",
+   "sub": "On yıl beklemek",
+   "say": "Ama işin tuhafı şu: Fleming keşfini yayımladı, fakat penisilini saf hâlde elde etmek çok zordu. Fleming bu konuda ilk gözlemlerinden sonra pek fazla çalışma yapmadı. Penisilin, neredeyse on yıl boyunca bir bilimsel merak olarak kaldı.",
+   "extras": [
+    "book",
+    "question"
+   ]
+  },
+  {
+   "title": "1939: OXFORD",
+   "object": "book",
+   "sub": "Florey ve Chain",
+   "say": "Sonra sahneye Oxford Üniversitesi'nden bir ekip çıktı. 1939'da Avustralyalı Howard Florey ve Nazi Almanyası'ndan kaçmış biyokimyacı Ernst Chain, penisilin üzerinde çalışmaya başladı. Chain, Fleming'in makalesini okuyup bu konuyu önermişti.",
+   "kicker": "3. BÖLÜM",
+   "extras": [
+    "jar",
+    "lightbulb"
+   ]
+  },
+  {
+   "title": "SÜRGÜLERDEN KÜVETLERE",
+   "object": "jar",
+   "sub": "Norman Heatley",
+   "say": "Ekibin en önemli isimlerinden biri biyokimyacı Norman Heatley'di. Heatley, küfü üretmek için bulabildiği her kabı kullandı: şişeler, kaplar, hatta hastane sürgüleri. Sonra sıvıyı süzüp penisilini saflaştırmanın yollarını geliştirdi.",
+   "extras": [
+    "drop",
+    "hand"
+   ]
+  },
+  {
+   "title": "MAYIS 1940: FARELER",
+   "object": "paw",
+   "sub": "Kritik deney",
+   "say": "Mayıs 1940'ta Florey ve Chain bir grup fareye streptokok bakterisi bulaştırdı. Tedavi edilmeyen farelerin yarısı kan zehirlenmesinden öldü. Penisilin verilen farelerin hepsi ise hayatta kaldı. Bu, her şeyi değiştiren sonuçtu.",
+   "extras": [
+    "bacteria",
+    "pill"
+   ]
+  },
+  {
+   "title": "İLK HASTA",
+   "object": "heart",
+   "sub": "Bir polis memuru",
+   "say": "Eylül 1940'ta ilk insan hasta için umut doğdu. Albert Alexander adlı bir polis memuru, gül bahçesinde çalışırken yüzünü çizmişti ve yara ağır bir enfeksiyona dönüşmüştü. Ekip ona saflaştırılmış penisilin verdi.",
+   "kicker": "4. BÖLÜM",
+   "extras": [
+    "flower",
+    "thermometer"
+   ]
+  },
+  {
+   "title": "YETMEYEN İLAÇ",
+   "object": "hourglass",
+   "sub": "Acı bir son",
+   "say": "Beş günlük iğnelerden sonra Alexander iyileşmeye başladı. Ama ekibin elinde enfeksiyonu tamamen yok edecek kadar penisilin yoktu. İlaç bitti ve Alexander sonunda hayatını kaybetti. Ama penisilinin insanlarda işe yaradığı artık kanıtlanmıştı.",
+   "extras": [
+    "pill",
+    "heart"
+   ]
+  },
+  {
+   "title": "SORUN: MİKTAR",
+   "object": "pill",
+   "sub": "Savaş ortasında üretim",
+   "say": "Asıl sorun artık miktardı. İkinci Dünya Savaşı sürüyordu ve İngiltere'nin kaynakları sınırlıydı. Temmuz 1941'de Florey ve Heatley, yardım bulmak için Amerika'ya gitti.",
+   "kicker": "5. BÖLÜM",
+   "extras": [
+    "flag",
+    "clock"
+   ]
+  },
+  {
+   "title": "ABD'DE SERİ ÜRETİM",
+   "object": "jar",
+   "sub": "Yeni küf türleri",
+   "say": "ABD'de özel şirketler ve ABD Tarım Bakanlığı, daha verimli küf türleri buldu ve seri üretim yöntemleri geliştirdi. Laboratuvarda damla damla elde edilen ilaç, artık fabrikalarda üretilmeye başladı.",
+   "extras": [
+    "pill",
+    "lightbulb"
+   ]
+  },
+  {
+   "title": "D-DAY İÇİN 2,3 MİLYON",
+   "object": "pill",
+   "sub": "Savaşta kurtarılan hayatlar",
+   "say": "National Geographic'e göre Normandiya Çıkarması, yani D-Day için 2,3 milyon doz penisilin üretildi. Penisilin, Müttefik askerlerinin binlercesinin hayatını kurtardı. Savaşın sonunda Amerikan ilaç şirketleri her ay devasa miktarlarda penisilin üretiyordu.",
+   "extras": [
+    "flag",
+    "heart"
+   ]
+  },
+  {
+   "title": "1945: NOBEL",
+   "object": "star",
+   "sub": "Üç bilim insanı",
+   "say": "1945'te Alexander Fleming, Howard Florey ve Ernst Chain, penisilinin keşfi ve geliştirilmesi için Nobel Fizyoloji veya Tıp Ödülü'nü paylaştı. Savaş bittikten sonra penisilin herkesin ulaşabileceği bir ilaç oldu.",
+   "kicker": "FİNAL",
+   "extras": [
+    "crown",
+    "book"
+   ]
+  },
+  {
+   "title": "BİR UYARI",
+   "object": "bacteria",
+   "sub": "Antibiyotik direnci",
+   "say": "Ama hikâyenin bir uyarısı da var. Antibiyotikleri gereksiz kullandıkça bazı bakteriler onlara karşı direnç kazanabiliyor. Bu yüzden antibiyotikleri sadece doktorun önerdiği şekilde kullanmak, bu mucizeyi korumak demek.",
+   "extras": [
+    "pill",
+    "question"
+   ]
+  }
+ ],
+ "outro": {
+  "say": "Penisilinin hikâyesini anlattık: dağınık bir masa, bir küf ve milyonlarca hayat. Sence tarihin en önemli tesadüfi keşfi hangisi? Yorumlara yaz, abone olmayı da unutma!",
+  "headline": "SENCE HANGİSİ?",
+  "cta": "Yorumlara yaz",
+  "object": "pill",
+  "extras": [
+   "bacteria",
+   "lightbulb"
+  ]
+ },
+ "meta": {
+  "title": "Penisilin: Dünyayı Değiştiren Kaza 💊 | Bir Küf Milyonlarca Hayat Kurtardı",
+  "caption": "Dağınık bir laboratuvar masası, bir küf ve on yıl unutulan bir keşif: penisilinin tıp tarihini değiştiren gerçek hikâyesi.",
+  "hashtags": [
+   "#bilim",
+   "#tarih",
+   "#tıp",
+   "#penisilin",
+   "#sağlık",
+   "#belgesel",
+   "#keşifkutusu"
+  ]
+ }
+}
