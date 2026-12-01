@@ -975,7 +975,9 @@ function renderScene3D(t) {
   const ent = eOutBack(age / 0.7, 1.6);
   o.holder.scale.setScalar(Math.max(0.001, ent * (1 - 0.6 * outK)));
   o.holder.rotation.y = -1.4 * (1 - eOutCubic(age / 0.9)) + 0.35 * Math.sin(age * 0.6);
-  o.holder.position.y = -0.05 + 0.06 * Math.sin(age * 1.6);
+  const sayiSahne = TUR === "sayilar" && S0.type !== "hook" && S0.type !== "outro" && SC[S0.k] && SC[S0.k].count != null; // dev sayıya yer aç
+  o.holder.position.y = (sayiSahne ? -0.55 : -0.05) + 0.06 * Math.sin(age * 1.6);
+  if (sayiSahne) o.holder.scale.multiplyScalar(0.82);
   if (o.obj.userData.update) o.obj.userData.update(age);
   const acc = new THREE.Color(th.accent);
   // yan nesneler: sırayla gelir, ana nesnenin çevresinde süzülür
@@ -1010,10 +1012,10 @@ function progress(si, t, th) {
     if (on > 0) { rrect(x0 + i * (sw + g), y, sw * on, 10, 5); ctx.fillStyle = i === k ? th.accent : "rgba(255,255,255,0.85)"; ctx.fill(); }
   }
 }
-function drawTitle(text, t0, t, th, { y = 330, maxSize = 132, maxChars = 13, count = null, cntT = null } = {}) {
+function drawTitle(text, t0, t, th, { y = 330, maxSize = 132, maxChars = 13, count = null, cntT = null, maxLines = 3 } = {}) {
   let s = UP(text);
   if (count != null && s.includes("{N}")) s = s.replace("{N}", fmt(count * eOutExpo((t - cntT[0]) / (cntT[1] - cntT[0]))));
-  const lines = wrapLines(s, maxChars).slice(0, 3);
+  const lines = wrapLines(s, maxChars).slice(0, maxLines);
   lines.forEach((ln, i) => {
     const last = i === lines.length - 1; let size = last && lines.length > 1 ? maxSize * 1.15 : maxSize;
     while (measure(ln, size, "Mont", 900, -2) > 960 && size > 50) size -= 4;
@@ -1036,24 +1038,68 @@ function chip(text, y, t0, t, th) {
   ctx.restore();
 }
 
+
+// ---------------- video türleri: bilgi (varsayılan), efsane, sayilar
+const TUR = TL.tur || "bilgi";
+const HUKUM = { "EFSANE": "#ff3b4f", "YANLIŞ": "#ff3b4f", "GERÇEK": "#2fe07a", "DOĞRU": "#2fe07a", "KISMEN": "#ffb020" };
+function stamp(text, cx, cy, t0, t) {
+  const a = t - t0; if (a <= 0) return 0;
+  const k = eOutBack(a / 0.28, 1.6), col = HUKUM[text] || "#ffb020", size = 120;
+  const w = measure(text, size, "Mont", 900, 6) + 90, h = size + 50;
+  const sh = a < 0.35 ? (1 - a / 0.35) * 14 : 0;
+  ctx.save(); ctx.translate(cx + sh * Math.sin(a * 90), cy + sh * Math.cos(a * 70)); ctx.rotate(-0.12); const sc = lerp(2.6, 1, clamp(k)); ctx.scale(sc, sc); ctx.globalAlpha *= clamp(a / 0.12);
+  ctx.shadowColor = col; ctx.shadowBlur = 40;
+  rrect(-w / 2, -h / 2, w, h, 22); ctx.lineWidth = 14; ctx.strokeStyle = col; ctx.stroke();
+  rrect(-w / 2 + 16, -h / 2 + 16, w - 32, h - 32, 12); ctx.lineWidth = 4; ctx.stroke();
+  ctx.shadowBlur = 0; txt(text, 0, size * 0.36, { size, align: "center", fill: col, ls: 6 });
+  ctx.restore();
+  return a < 0.35 ? (1 - a / 0.35) : 0; // sarsıntı gücü
+}
+function corner(th) { // türün köşe rozeti: her türün kendine has kimliği olsun
+  const lab = TUR === "efsane" ? "EFSANE Mİ, GERÇEK Mİ?" : TUR === "sayilar" ? "SAYILARLA" : null; if (!lab) return;
+  ctx.save(); const size = 30, w = measure(lab, size, "Mont", 900, 3) + 50;
+  rrect(DW - w - 50, 110, w, 52, 26); ctx.fillStyle = "rgba(0,0,0,0.45)"; ctx.fill(); ctx.lineWidth = 3; ctx.strokeStyle = TUR === "efsane" ? "#ff3b4f" : th.accent; ctx.stroke();
+  txt(lab, DW - w / 2 - 50, 147, { size, align: "center", fill: "#fff", ls: 3 }); ctx.restore();
+}
+function bigNumber(d, S0, t, th) { // Sayılarla: sahnenin yıldızı dev sayı
+  const t0 = S0.t0, label = UP((d.title || "").replace("{n}", "").replace("{N}", "").replace(/\s+/g, " ").trim());
+  const lk = eOutBack((t - t0 - 0.05) / 0.3, 1.8);
+  if (lk > 0 && label) { ctx.save(); ctx.globalAlpha *= clamp(lk * 2); txt(label, DW / 2, 330, { size: 64, align: "center", fill: "#fff", stroke: "rgba(5,8,25,0.9)", sw: 10, ls: 2 }); ctx.restore(); }
+  const c0 = S0.count0 ?? t0 + 0.3, c1 = S0.count1 ?? t0 + 1.4, q = clamp((t - c0) / (c1 - c0));
+  const val = fmt(d.count * eOutExpo(q)), unit = d.unit ? UP(d.unit) : "";
+  let size = 300; while (measure(val, size, "Mont", 900, -6) > 900 && size > 120) size -= 10;
+  const pop = q >= 1 ? 1 + 0.08 * Math.exp(-(t - c1) * 8) : 1;
+  ctx.save(); ctx.translate(DW / 2, 560); ctx.scale(pop, pop);
+  txt(val, 0, 0, { size, align: "center", fill: th.accent, stroke: "rgba(5,8,25,0.95)", sw: 18, glow: th.accent, glowBlur: 60, ls: -6 });
+  ctx.restore();
+  if (unit) txt(unit, DW / 2, 650, { size: 58, align: "center", fill: "#fff", stroke: "rgba(5,8,25,0.9)", sw: 10 });
+  const bw = 520 * eOutCubic(q); rrect(DW / 2 - 260, unit ? 680 : 600, bw, 10, 5); ctx.fillStyle = th.accent; ctx.fill();
+  return unit ? 700 : 620;
+}
+
 function overlay(t, info) {
   const S0 = info.S, th = info.th, age = t - S0.t0, left = S0.t1 - t, exit = eInCubic(1 - left / 0.25);
   const tg = ctx.createLinearGradient(0, 0, 0, 760); tg.addColorStop(0, "rgba(3,6,20,0.6)"); tg.addColorStop(1, "rgba(3,6,20,0)"); ctx.fillStyle = tg; if (!YATAY) ctx.fillRect(0, 0, DW, 760);
   const bg = ctx.createLinearGradient(0, 1200, 0, DH); bg.addColorStop(0, "rgba(3,6,20,0)"); bg.addColorStop(1, "rgba(3,6,20,0.55)"); ctx.fillStyle = bg; if (!YATAY) ctx.fillRect(0, 1200, DW, DH - 1200);
   ctx.save(); ctx.globalAlpha = 1 - exit; ctx.translate(0, -exit * 60);
   if (S0.type === "hook") {
-    pill(UP(TL.hook.kicker || "BUNU BİLİYOR MUYDUN?"), DW / 2, 285, { size: 44, bg: th.accent === "#ffd23f" ? "#ff7a1a" : "#ff7a1a", k: eOutBack(age / 0.35, 2) });
-    drawTitle(TL.hook.headline || TL.title, S0.t0 + 0.15, t, th, { y: 380, maxSize: 124, maxChars: 12 });
+    const hk = TUR === "efsane" ? "EFSANE Mİ, GERÇEK Mİ?" : TUR === "sayilar" ? "SAYILARLA" : (TL.hook.kicker || "BUNU BİLİYOR MUYDUN?");
+    pill(UP(TL.hook.kicker && TUR === "bilgi" ? TL.hook.kicker : hk), DW / 2, 285, { size: 44, bg: TUR === "efsane" ? "#ff3b4f" : TUR === "sayilar" ? "#7a5cff" : "#ff7a1a", k: eOutBack(age / 0.35, 2) });
+    const hy = drawTitle((TUR === "efsane" ? "“" + (TL.hook.headline || TL.title) + "”" : (TL.hook.headline || TL.title)), S0.t0 + 0.15, t, th, TUR === "efsane" ? { y: 360, maxSize: 92, maxChars: 15, maxLines: 4 } : { y: 380, maxSize: 124, maxChars: 12 });
+
   } else if (S0.type === "outro") {
     drawTitle(TL.outro.headline || "SENCE?", S0.t0, t, th, { y: 300, maxSize: 112, maxChars: 14 });
     const ck = eOutBack((age - 1.0) / 0.4, 2);
     if (ck > 0) pill(UP(TL.outro.cta || "Yorumlara yaz"), DW / 2, YATAY ? 900 : 1210, { size: 46, bg: "#ffffff", fg: "#0b1230", k: ck, ls: 1 });
   } else {
     const d = SC[S0.k];
-    progress(info.si, t, th);
+    progress(info.si, t, th); corner(th);
     if (d.kicker) pill(UP(d.kicker), DW / 2, 262, { size: 30, bg: "rgba(255,255,255,0.14)", k: eOutBack(age / 0.3, 1.8), ls: 3 });
-    const yEnd = drawTitle(d.title || "", S0.t0, t, th, { y: 320, count: d.count ?? null, cntT: [S0.count0 ?? S0.t0 + 0.3, S0.count1 ?? S0.t0 + 1.2] });
-    if (d.sub) chip(d.sub, Math.min(yEnd + 14, 640), S0.t0 + 0.45, t, th);
+    let yEnd;
+    if (TUR === "sayilar" && d.count != null) yEnd = bigNumber(d, S0, t, th);
+    else yEnd = drawTitle(d.title || "", S0.t0, t, th, { y: 320, count: d.count ?? null, cntT: [S0.count0 ?? S0.t0 + 0.3, S0.count1 ?? S0.t0 + 1.2] });
+    if (d.sub) chip(d.sub, Math.min(yEnd + 14, 760), S0.t0 + 0.45, t, th);
+    if (d.hukum) { stamp(UP(d.hukum), DW / 2, YATAY ? 1000 : 1170, S0.t0 + (d.hukum_t ?? 1.1), t); }
   }
   ctx.restore();
 }
