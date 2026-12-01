@@ -176,5 +176,5 @@ def build_explainer(spec, segs, words, total):
     tl = {"fps": 30, "W": 1920 if land else 1080, "H": 1080 if land else 1920, "landscape": land,
           "duration": round(end, 3), "title": spec["title"],
           "theme": spec.get("theme", "space"), "hook": spec["hook"], "outro": spec["outro"],
-          "spec_scenes": sc, "scenes": scenes, "captions": chunks}
+          "spec_scenes": sc, "scenes": scenes, "captions": chunks, "tur": spec.get("tur", "bilgi")}
     return tl, events, intensity, end
